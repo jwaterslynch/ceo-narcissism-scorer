@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+src/narc_score/__init__.py
+src/narc_score/__main__.py
+src/narc_score/cli.py
+src/narc_score/io_utils.py
+src/narc_score/lexicon.py
+src/narc_score/matcher.py
+src/narc_score/preprocess.py
+src/narc_score/scoring.py
+src/narc_score/types.py
+src/narc_score.egg-info/PKG-INFO
+src/narc_score.egg-info/SOURCES.txt
+src/narc_score.egg-info/dependency_links.txt
+src/narc_score.egg-info/top_level.txt
+tests/test_smoke.py

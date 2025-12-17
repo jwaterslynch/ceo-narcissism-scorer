@@ -1,0 +1,40 @@
+{
+  "low_candidate_sources": [
+    {
+      "label": "GOV.UK style guide (neutral public sector writing)",
+      "url": "https://www.gov.uk/guidance/style-guide/a-to-z",
+      "notes": "Often low on self-praise language; useful as a low-score sanity check."
+    }
+  ],
+  "medium_candidate_sources": [
+    {
+      "label": "Company 'about us' page with moderate promotional language (Manulife example)",
+      "url": "https://www.manulife.com/ca/en/about-us/who-we-are/our-story",
+      "notes": "Contains some 'market leader' framing, but not extreme."
+    }
+  ],
+  "high_candidate_sources": [
+    {
+      "label": "Press/news item with explicit 'world market leader' and 'we are proud' framing (KRAFT example)",
+      "url": "https://kraft-fuehranlagen.de/en/news/n122",
+      "notes": "Dense with self-praise phrases; likely to trigger lexicon."
+    },
+    {
+      "label": "Corporate marketing interview with 'global market leader' language (STIHL example)",
+      "url": "https://corporate.stihl.com.ar/en/stihl-journal/corporate-insights/opening-stihl-brand-world",
+      "notes": "Another high-promotion sample for quick testing."
+    }
+  ],
+  "earnings_call_transcript_examples": [
+    {
+      "label": "Seeking Alpha transcripts index",
+      "url": "https://seekingalpha.com/earnings/earnings-call-transcripts",
+      "notes": "Example source for earnings call transcript HTML pages."
+    },
+    {
+      "label": "Example earnings call transcript page (WIX Q1 2025)",
+      "url": "https://seekingalpha.com/article/4788902-wix-com-ltd-wix-q1-2025-earnings-call-transcript",
+      "notes": "Concrete example page for testing HTML-to-text extraction."
+    }
+  ]
+}

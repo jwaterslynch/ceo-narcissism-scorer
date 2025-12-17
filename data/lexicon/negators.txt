@@ -1,0 +1,31 @@
+# Negators list
+negators = {
+    # Common single-word negators
+    "no", "not", "never", "none", "neither", "nowhere", "nothing", "nobody", "nor", "cannot", "without", "absent",
+
+    # Contractions and auxiliary negators
+    "ain't", "isn't", "aren't", "wasn't", "weren't", "hasn't", "haven't", "hadn't", "doesn't", "don't", "didn't",
+    "won't", "wouldn't", "shouldn't", "couldn't", "can't", "mustn't",
+
+    # Soft negators or adverbs
+    "hardly", "scarcely", "seldom", "barely", "rarely", "almost never", "virtually no",
+
+    # Phrasal negators
+    "far from", "no longer", "never ever", "not quite", "other than", "rather than", "less than", "instead of",
+    "under no circumstances", "not at all", "by no means", "far removed from", "hardly ever", "not in any way",
+
+    # Domain-specific negators
+    "denies", "denied", "fails", "failed", "excludes", "excluded", "prohibits", "forbids", "prevents", "restricts",
+    "lack of", "has failed to", "does not indicate", "no evidence of", "has yet to", "has not been",
+
+    # Rare or formal negation patterns
+    "devoid of", "absent from", "contrary to", "opposite of", "disproves", "doubtful of", "unlikely to", 
+    "fails to achieve", "falls short of", "not evident in", "not supported by", "impossible to",
+
+    # Legal or policy-related negators
+    "nullifies", "invalidates", "voids", "negates", "renders moot", "does not comply", "inconsistent with",
+
+    # Contextual negation patterns
+    "far from being", "far from achieving", "no intention of", "not intended to", "does not align with",
+    "contradicts", "opposes", "opposed to", "unlikely that", "no chance of"
+}
